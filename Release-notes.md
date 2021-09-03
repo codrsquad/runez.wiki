@@ -1,5 +1,11 @@
 # Release notes
 
+## 3.3.0 (2021-09-03)
+
+* **changed default**: `flattened()` and `joined()` have now `keep_empty=False` by default.
+  Found that in 99% of cases, empty items are NOT interesting, so changing the default to reflect that
+
+
 ## 3.2.4 (2021-08-31)
 
 * Much better `find_caller()` interface and implementation
