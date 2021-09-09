@@ -1,9 +1,28 @@
 # Release notes
 
-## 3.3.0 (2021-09-03)
+## 3.3.4 (2021-09-08)
+
+* Made all API calls consistent
+
+  * All "getters" now do `fatal=False, logger=False`, meaning they don't abort by default, and `trace()` their activity
+
+  * All "operations" default to `fatal=True, logger=UNSET`, meaning they abort on failure, and use the default logger
+
+
+## 3.3.7 (2021-09-06)
 
 * **changed default**: `flattened()` and `joined()` have now `keep_empty=False` by default.
   Found that in 99% of cases, empty items are NOT interesting, so changing the default to reflect that
+
+* Friendlier stack trace on forbidden remote http calls in tests
+
+* `(de)compress()` have a consistent behavior for all compression types
+
+* Automatically apply validate `#sha256=` checksum in `http.download()`, if checksum stated as url fragment
+
+* Added 'SYS_INFO.platform_id`
+
+* Colors can be now reference by their name
 
 
 ## 3.2.4 (2021-08-31)
