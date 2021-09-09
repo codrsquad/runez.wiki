@@ -1,6 +1,6 @@
 # Release notes
 
-## 3.3.4 (2021-09-08)
+## 3.4.0 (2021-09-08)
 
 * Made all API calls consistent
 
