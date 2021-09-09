@@ -8,7 +8,7 @@
 
   * All "operations" default to `fatal=True, logger=UNSET`, meaning they abort on failure, and use the default logger
 
-* Allow to turn on trace logging in cli.run(), more type annotations
+* Allow to turn on trace logging in `cli.run()`, more type annotations
 
 
 ## 3.3.7 (2021-09-06)
