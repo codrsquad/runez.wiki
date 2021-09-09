@@ -1,12 +1,14 @@
 # Release notes
 
-## 3.4.0 (2021-09-08)
+## 3.4.1 (2021-09-08)
 
 * Made all API calls consistent
 
   * All "getters" now do `fatal=False, logger=False`, meaning they don't abort by default, and `trace()` their activity
 
   * All "operations" default to `fatal=True, logger=UNSET`, meaning they abort on failure, and use the default logger
+
+* Allow to turn on trace logging in cli.run(), more type annotations
 
 
 ## 3.3.7 (2021-09-06)
